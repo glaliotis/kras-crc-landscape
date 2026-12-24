@@ -1,5 +1,5 @@
 trial,endpoint,medians_months,hr,ci_low,ci_high,p,source_type,source
-CodeBreaK 300,PFS,5.6 vs 2.2,0.49,0.3,0.8,0.006,peer-reviewed,https://doi.org/10.1056/NEJMoa2308795
+CodeBreaK 300,PFS,5.6 vs 2.0,0.48,0.3,0.78,0.005,peer-reviewed,https://doi.org/10.1200/JCO-24-02026
 CodeBreaK 300,OS,NR vs 10.3,0.7,0.41,1.18,0.20,peer-reviewed,https://doi.org/10.1200/JCO-24-02026
 KRYSTAL-10,PFS,7.5 vs 8.1,0.89,0.71,1.13,0.32,congress abstract,https://doi.org/10.1016/j.annonc.2026.06.005
 KRYSTAL-10,OS,21.6 vs 21.7,0.83,0.67,1.03,0.09,congress abstract,https://doi.org/10.1016/j.annonc.2026.06.005
