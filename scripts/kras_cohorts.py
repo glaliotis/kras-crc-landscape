@@ -19,6 +19,8 @@ LABELS = {"crc_sysucc_2022": "SYSUCC 2022", "coadread_dfci_2016": "DFCI 2016",
           "crc_dd_2022": "MSK RAS/BRAF dual 2022", "coadread_mskresistance_2022": "MSK resistance 2022"}
 # Assembled because of RAS-pathway alterations; used only in the sensitivity analysis.
 SELECTED = {"crc_dd_2022", "coadread_mskresistance_2022"}
+# No license file in the cBioPortal datahub; patient-level data are not stored in this repository.
+NOT_SHARED = {"crc_sysucc_2022", "coadread_cass_2020", "crc_hta8_htan_2024"}
 NONCODING = {"Silent", "Intron", "3'UTR", "5'UTR", "RNA", "IGR", "5'Flank"}
 GENES = ["KRAS", "NRAS", "BRAF", "APC", "TP53", "PIK3CA", "SMAD4", "PTEN", "AKT1", "AKT2", "AKT3",
          "STK11", "KEAP1"]

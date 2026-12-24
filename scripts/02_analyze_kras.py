@@ -1,15 +1,29 @@
 """Patient-level KRAS analysis. Writes the tables behind Figure 2 to results/."""
 import pandas as pd
 
-from kras_cohorts import (LABELS, ROOT, SELECTED, associations, codon_counts, load_samples,
-                          populations, to_patients, variant_counts, wilson)
+from kras_cohorts import (GENES, LABELS, NOT_SHARED, PARTNERS, ROOT, SELECTED, associations, codon_counts,
+                          load_samples, populations, table, to_patients, variant_counts, wilson)
 
 OUT = ROOT / "results"
 OUT.mkdir(exist_ok=True)
+MID = ROOT / "intermediates"
+MID.mkdir(exist_ok=True)
 samples = load_samples()
 patients = to_patients(samples)
 pops = populations(patients)
 primary = pops["8 unselected cohorts"]
+
+# Intermediates: one row per patient (shareable studies only), and counts by cohort for all ten studies.
+shared = patients[~patients.study.isin(NOT_SHARED)]
+shared[["study", "patient", "msi", "tmb"]].assign(
+    **{g: shared[g].apply(";".join) for g in GENES}).to_csv(MID / "patients_seven_studies.csv", index=False)
+rows = []
+for study, x in patients.groupby("study", sort=False):
+    for gene in PARTNERS:
+        t = table(x, gene)
+        rows.append({"study": study, "gene": gene, "both_mutated": t[0, 0], "kras_only": t[0, 1],
+                     "gene_only": t[1, 0], "neither": t[1, 1], "informative": bool(t[:, 0].sum()) or gene == "BRAF V600E"})
+pd.DataFrame(rows).to_csv(MID / "gene_counts_by_cohort.csv", index=False)
 
 
 def frequency(k, n):

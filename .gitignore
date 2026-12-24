@@ -1,3 +1,6 @@
-data/raw/
+# Studies without a license file: download with scripts/01_download_cbioportal.py
+data/raw/crc_sysucc_2022.json
+data/raw/coadread_cass_2020.json
+data/raw/crc_hta8_htan_2024.json
 figures/
 __pycache__/

@@ -1,18 +1,21 @@
-# KRAS mutations and KRAS G12C inhibitors in colorectal cancer: analysis code
+# KRAS mutations and KRAS G12C inhibitors in colorectal cancer: data and analysis code
 
-Code and source values for Figures 2 and 4 of the review "KRAS Inhibitors in Colorectal Cancer: From Undruggable Target to Clinical Reality" (Laliotis G, Saeed Azhar, Pourbahrighesmat S, Tojjari A, Singhi A, Saeed Anwaar).
+Data, intermediates and code for Figures 2 and 4 of the review "KRAS Inhibitors in Colorectal Cancer: From Undruggable Target to Clinical Reality" (Laliotis G, Saeed Azhar, Pourbahrighesmat S, Tojjari A, Singhi A, Saeed Anwaar).
 
 ## What is here
 
 | Path | Content |
 |---|---|
-| `scripts/01_download_cbioportal.py` | Downloads the ten studies from the public cBioPortal API to `data/raw/` |
+| `data/raw/` | Input data of seven of the ten cBioPortal studies; `data/README.md` gives the terms and publication of each study |
+| `intermediates/patients_seven_studies.csv` | One row per patient for these seven studies: microsatellite status, tumor mutational burden and protein changes in 13 genes |
+| `intermediates/gene_counts_by_cohort.csv` | Co-occurrence counts of KRAS and each gene for all ten studies |
+| `scripts/01_download_cbioportal.py` | Downloads the three studies that are not included here from the public cBioPortal API to `data/raw/` |
 | `scripts/kras_cohorts.py` | Shared functions: patient-level tables, confidence intervals, association tests |
-| `scripts/02_analyze_kras.py` | Writes the result tables to `results/` |
+| `scripts/02_analyze_kras.py` | Writes the tables in `intermediates/` and `results/` |
 | `scripts/03_figure2.py` | Draws Figure 2 |
 | `scripts/04_figure4.py` | Draws Figure 4 from the two CSV files in `data/` |
 | `data/figure4_response_rates.csv`, `data/figure4_hazard_ratios.csv` | Published clinical values in Figure 4, each with its source |
-| `results/` | Aggregate counts and estimates (no patient-level data) |
+| `results/` | Aggregate counts and estimates for all ten studies |
 
 ## How to run
 
@@ -24,7 +27,7 @@ python scripts/03_figure2.py
 python scripts/04_figure4.py
 ```
 
-Figure 4 does not need the download. The figures use the Liberation Sans font; matplotlib falls back to its default font if it is not installed.
+The first script fetches `crc_sysucc_2022`, `coadread_cass_2020` and `crc_hta8_htan_2024`, which the full analysis and Figure 2 need. Figure 4 does not need the download. The figures use the Liberation Sans font; matplotlib falls back to its default font if it is not installed.
 
 ## Methods in brief
 
@@ -36,8 +39,8 @@ In the Figure 4 files, an empty confidence interval means that the source did no
 
 ## Data source and terms
 
-Mutation and clinical data come from [cBioPortal](https://www.cbioportal.org). Unless a study states otherwise, cBioPortal data are available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) with attribution to the original studies. Patient-level data are not redistributed here. Please cite cBioPortal (Cerami et al., 2012; Gao et al., 2013; de Bruijn et al., 2023) and the original studies:
+Mutation and clinical data come from [cBioPortal](https://www.cbioportal.org). Unless a study states otherwise, cBioPortal data are available under the [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/) with attribution to the original studies. Patient-level data are included for the seven studies with stated terms. The other three have no license file in the cBioPortal datahub, so only their aggregate counts are included and the script retrieves the rest from cBioPortal. Please cite cBioPortal (Cerami et al., 2012; Gao et al., 2013; de Bruijn et al., 2023) and the original studies:
 
 `crc_sysucc_2022`, `coadread_dfci_2016`, `crc_apc_impact_2020`, `coadread_tcga`, `coadread_cass_2020`, `coadread_genentech`, `coadread_mskcc`, `crc_hta8_htan_2024`, `crc_dd_2022`, `coadread_mskresistance_2022`
 
-The code is released under the MIT License (see `LICENSE`). The tables in `results/` are derived from cBioPortal data and are shared under ODbL 1.0.
+The code is released under the MIT License (see `LICENSE`). The six ODbL studies in `data/raw/`, and the tables in `intermediates/` and `results/`, are shared under ODbL 1.0. TCGA data, including the TCGA rows in `intermediates/`, keep their original terms (see `data/README.md`).
