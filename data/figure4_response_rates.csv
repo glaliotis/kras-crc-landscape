@@ -1,0 +1,21 @@
+group,regimen,trial,n,orr_percent,ci_low,ci_high,median_pfs_months,randomized_arm,source_type,source
+KRAS G12C inhibitor alone,Sotorasib,"CodeBreaK 100, phase 2",62,9.7,3.6,19.9,4.0,no,peer-reviewed,https://doi.org/10.1016/S1470-2045(21)00605-7
+KRAS G12C inhibitor alone,Olomorasib,Phase 1/2,29,10.3,2.2,27.4,4.2,no,peer-reviewed,https://doi.org/10.1038/s41467-026-69943-7
+KRAS G12C inhibitor alone,Adagrasib,"KRYSTAL-1, first cohort",43,19,8,33,5.6,no,peer-reviewed,https://doi.org/10.1056/NEJMoa2212419
+KRAS G12C inhibitor alone,Garsorasib,Phase 2,26,19.2,6.6,39.4,5.5,no,peer-reviewed,https://doi.org/10.1038/s41392-025-02274-z
+KRAS G12C inhibitor alone,Adagrasib,"KRYSTAL-1, second cohort",42,21.4,10.3,36.8,4.1,no,peer-reviewed,https://doi.org/10.1158/2159-8290.CD-24-0217
+KRAS G12C inhibitor alone,Glecirasib,Phase 1/2,44,23,11,38,5.6,no,peer-reviewed,https://doi.org/10.1016/S2468-1253(25)00267-5
+KRAS G12C inhibitor alone,Divarasib,Phase 1,55,29.1,17.6,42.9,5.6,no,peer-reviewed,https://doi.org/10.1056/NEJMoa2303810
+KRAS G12C inhibitor alone,Calderasib,"KANDLELIT-001, phase 1",65,34,,,6.2,no,congress abstract,https://doi.org/10.1016/j.annonc.2026.05.010
+KRAS G12C inhibitor alone,Fulzerasib,"Phase 1, pooled",56,44.6,31.3,58.5,8.1,no,peer-reviewed,https://doi.org/10.1038/s41392-025-02315-7
+KRAS G12C inhibitor + anti-EGFR antibody,Sotorasib + panitumumab,"CodeBreaK 300, phase 3 (960 mg)",53,26.4,15.3,40.3,5.6,yes,peer-reviewed,https://doi.org/10.1056/NEJMoa2308795
+KRAS G12C inhibitor + anti-EGFR antibody,Sotorasib + panitumumab,"CodeBreaK 101, phase 1b",40,30.0,16.6,46.5,5.7,no,peer-reviewed,https://doi.org/10.1038/s41591-023-02717-6
+KRAS G12C inhibitor + anti-EGFR antibody,Adagrasib + cetuximab,"KRYSTAL-1, phase 1b/2 pooled",94,34.0,24.6,44.5,6.9,no,peer-reviewed,https://doi.org/10.1158/2159-8290.CD-24-0217
+KRAS G12C inhibitor + anti-EGFR antibody,Olomorasib + cetuximab,Phase 1/2,93,42,,,7.4,no,congress abstract,https://doi.org/10.1200/JCO.2025.43.16_suppl.3507
+KRAS G12C inhibitor + anti-EGFR antibody,Garsorasib + cetuximab,Phase 2,42,45.2,29.8,61.3,7.5,no,peer-reviewed,https://doi.org/10.1038/s41392-025-02274-z
+KRAS G12C inhibitor + anti-EGFR antibody,Calderasib + cetuximab,"KANDLELIT-001, phase 1",77,46,,,8.5,no,congress abstract,https://doi.org/10.1016/j.annonc.2026.05.010
+KRAS G12C inhibitor + anti-EGFR antibody,Adagrasib + cetuximab,"KRYSTAL-10, phase 3 (2L)",231,47,,,7.5,yes,congress abstract,https://doi.org/10.1016/j.annonc.2026.06.005
+KRAS G12C inhibitor + anti-EGFR antibody,Glecirasib + cetuximab,Phase 1/2,46,50,35,65,6.9,no,peer-reviewed,https://doi.org/10.1016/S2468-1253(25)00267-5
+KRAS G12C inhibitor + anti-EGFR antibody,Divarasib + cetuximab,Phase 1b,24,62.5,40.6,81.2,8.1,no,peer-reviewed,https://doi.org/10.1038/s41591-023-02696-8
+KRAS G12C inhibitor + anti-EGFR antibody + chemotherapy,Sotorasib + panitumumab + FOLFIRI,CodeBreaK 101 (previously treated),46,56.5,41.1,71.1,8.3,no,peer-reviewed,https://doi.org/10.1016/j.esmoop.2026.108338
+KRAS G12C inhibitor + anti-EGFR antibody + chemotherapy,Calderasib + cetuximab + mFOLFOX6,KANDLELIT-001 (mixed lines),48,77,,,NS,no,congress abstract,https://doi.org/10.1016/j.annonc.2026.05.010

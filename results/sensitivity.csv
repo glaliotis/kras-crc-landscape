@@ -1,0 +1,14 @@
+population,patients,kras_mutant,percent_mutant,G12D_percent_of_mutant,G13D_percent_of_mutant,G12V_percent_of_mutant,G12C_percent_of_mutant,A146T_percent_of_mutant
+8 unselected cohorts,2641,877,33.2,30.4,19.4,18.9,6.8,6.2
+MSS and TMB <10 mutations/Mb,1758,564,32.1,31.7,19.7,19.3,7.4,5.3
+All MSS,1862,609,32.7,30.9,19.5,18.6,7.4,6.2
+MSI-H,209,44,21.1,20.5,34.1,6.8,2.3,9.1
+All 10 cohorts,2695,929,34.5,30.8,19.9,18.9,8.2,6.4
+Without SYSUCC 2022,1626,638,39.2,30.4,18.0,20.1,7.4,5.5
+Without DFCI 2016,2022,704,34.8,31.5,18.0,20.2,6.2,6.5
+Without MSK 2020,2170,639,29.4,30.0,20.5,18.8,6.7,5.8
+Without TCGA (Firehose Legacy),2418,781,32.3,30.2,20.5,18.3,6.9,5.9
+Without CAS 2020,2495,830,33.3,30.4,19.4,18.2,7.2,6.5
+Without Genentech 2012,2569,840,32.7,30.7,19.6,18.1,7.0,6.3
+Without MSK 2014,2572,839,32.6,30.0,19.4,19.2,6.4,6.3
+Without HTAN-MSK 2025,2615,868,33.2,30.3,19.4,19.0,6.8,6.2

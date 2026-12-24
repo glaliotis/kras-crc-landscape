@@ -1,0 +1,11 @@
+study,label,samples,patients,patients_with_mutation_data,kras_mutant,percent,ci_low,ci_high,primary_analysis
+crc_sysucc_2022,SYSUCC 2022,1015,1015,1015,239,23.5,21.0,26.3,True
+coadread_dfci_2016,DFCI 2016,619,619,619,173,27.9,24.6,31.6,True
+crc_apc_impact_2020,MSK 2020,471,471,471,238,50.5,46.0,55.0,True
+coadread_tcga,TCGA (Firehose Legacy),640,636,223,96,43.0,36.7,49.6,True
+coadread_cass_2020,CAS 2020,146,146,146,47,32.2,25.2,40.1,True
+coadread_genentech,Genentech 2012,74,74,72,37,51.4,40.1,62.6,True
+coadread_mskcc,MSK 2014,138,69,69,38,55.1,43.4,66.2,True
+crc_hta8_htan_2024,HTAN-MSK 2025,83,29,26,9,34.6,19.4,53.8,True
+crc_dd_2022,MSK RAS/BRAF dual 2022,47,47,47,45,95.7,85.8,98.8,False
+coadread_mskresistance_2022,MSK resistance 2022,22,10,10,10,100.0,72.2,100.0,False
